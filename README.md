@@ -20,16 +20,15 @@ I'm deeply fascinated by how cloud technology ☁️ is transforming the way mod
 ## 🚀 Tech Stack
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="50" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="50" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="50" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="50" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="50" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="50" alt="AWS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="50" alt="GitHub" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Java-Dark.svg" width="50" alt="Java" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Python-Dark.svg" width="50" alt="Python" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/JavaScript.svg" width="50" alt="JavaScript" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/React-Dark.svg" width="50" alt="React" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/MySQL-Dark.svg" width="50" alt="MySQL" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg" width="50" alt="Docker" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/AWS-Dark.svg" width="50" alt="AWS" />
+  <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Github-Dark.svg" width="50" alt="GitHub" />
 </div>
-
 ---
 
 <img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
