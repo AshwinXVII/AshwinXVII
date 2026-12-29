@@ -29,7 +29,7 @@ I'm deeply fascinated by how cloud technology ☁️ is transforming the way mod
   <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/AWS-Dark.svg" width="50" alt="AWS" />
   <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Github-Dark.svg" width="50" alt="GitHub" />
 </div>
----
+
 
 <img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
