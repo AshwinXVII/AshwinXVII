@@ -97,7 +97,6 @@ To become a highly skilled Software Engineer who designs innovative, scalable, a
 
 <img src="https://media.tenor.com/0ENB5HuTH0gAAAAi/trophy-beker.gif" width="90">
 
-<img src="https://github-profile-trophy.vercel.app/?username=AshwinXVII&theme=matrix&no-frame=true&row=1&column=6">
 
 ---
 
