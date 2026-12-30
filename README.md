@@ -87,7 +87,7 @@ To become a highly skilled Software Engineer who designs innovative, scalable, a
 
 ## 📊 GitHub Stats
 
-![Ashwin GitHub stats](https://github-readme-stats.vercel.app/api?username=AshwinXVII&show_icons=true)
+![Ashwin GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=AshwinXVII&show_icons=true&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=AshwinXVII)
 
